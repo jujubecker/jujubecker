@@ -68,62 +68,57 @@ A modalidade indicada é a mais barata em cada caso.
 
 ---
 
-## A questão em aberto: o encaixe hexagonal chega até o preço?
+## O ganho do encaixe hexagonal é nosso
 
-Como a faca é nossa, um rótulo **redondo** pode ser montado em fileiras alternadas, deslocadas
-em meio passo. Isso rende **15,5% a mais** por m²:
+Como a loja cobra pela área do retângulo pedido, e não por etiqueta, a forma como montamos
+a faca não altera o que pagamos — altera quantas etiquetas saem da mesma área. Logo, um
+rótulo **redondo** montado em fileiras alternadas rende **15,5% a mais** por m², e esses
+15,5% caem direto na margem.
 
-| Tamanho | Grade | Hexagonal | Custo/etiq. em grade | Custo/etiq. em hexagonal |
+| Tamanho | Grade (quadrado) | Hexagonal (redondo) | Custo/etiq. quadrado | Custo/etiq. redondo |
 |---|---|---|---|---|
-| 3 × 3 | 816/m² | 942/m² | R$ 0,0515 | R$ 0,0446 |
-| 4 × 4 | 494/m² | 570/m² | R$ 0,0851 | R$ 0,0737 |
-| 5 × 5 | 331/m² | 382/m² | R$ 0,1270 | R$ 0,1100 |
-| 6 × 6 | 237/m² | 273/m² | R$ 0,1774 | R$ 0,1536 |
-| 7 × 7 | 178/m² | 205/m² | R$ 0,2362 | R$ 0,2046 |
+| 3 × 3 | 816/m² | 942/m² | R$ 0,0515 | **R$ 0,0446** |
+| 4 × 4 | 494/m² | 570/m² | R$ 0,0851 | **R$ 0,0737** |
+| 5 × 5 | 331/m² | 382/m² | R$ 0,1270 | **R$ 0,1100** |
+| 6 × 6 | 237/m² | 273/m² | R$ 0,1774 | **R$ 0,1536** |
+| 7 × 7 | 178/m² | 205/m² | R$ 0,2362 | **R$ 0,2046** |
 
-**Mas o ganho só é real se o sistema cobrar pela montagem, e não pela fórmula dele.**
-Se o sistema calcula o m² a partir do tamanho da peça e da quantidade, ele provavelmente
-aplica uma área fixa por etiqueta — e nesse caso a montagem mais apertada economiza material
-da M2, não o nosso custo.
-
-Como descobrir: ver que m² o sistema devolve para entradas conhecidas (seção seguinte).
+No encaixe hexagonal o passo horizontal continua sendo lado + 0,5 cm, e as fileiras ficam
+a 0,866 desse passo uma da outra, cada uma deslocada em meio passo. Os 5 mm entre peças
+continuam respeitados em todas as direções, inclusive na diagonal.
 
 ---
 
-## Teste para mapear a fórmula do sistema
+## Fórmula da loja, verificada
 
-O sistema pede tamanho da peça e quantidade, e devolve o m². Rodando estas entradas e
-anotando o m² de cada uma, dá para saber exatamente como ele calcula — e aí a base passa a
-prever o custo sem precisar consultar.
+Medidas testadas no configurador do produto 35, em BOPP Adesivo Brilho 4/0:
 
-| # | Peça | Quantidade | m² que o sistema devolve |
-|---|---|---|---|
-| 1 | 5 × 5 | 1 | |
-| 2 | 5 × 5 | 100 | |
-| 3 | 5 × 5 | 331 | |
-| 4 | 5 × 5 | 1.000 | |
-| 5 | 3 × 3 | 1.000 | |
-| 6 | 7 × 7 | 1.000 | |
-| 7 | 5 × 5 redondo | 1.000 | |
+| Largura × Altura | m² | Cobrado |
+|---|---|---|
+| 1,00 × 1,00 m | 1,0000 | R$ 42,00 |
+| 0,56 × 0,56 m | 0,3136 | R$ 42,00 |
+| 0,50 × 0,50 m | 0,2500 | R$ 42,00 |
+| 0,20 × 0,20 m | 0,0400 | R$ 42,00 |
+| 0,10 × 0,10 m | 0,0100 | R$ 42,00 |
+| 2,00 × 1,00 m | 2,0000 | R$ 84,00 |
 
-O que cada linha revela:
+> **cobrado = máx(1 m²; largura × altura) × preço do m²**
 
-- **1 e 2** — se devolve menos de 1 m², existe mínimo na cobrança ou só no pedido.
-- **2, 3 e 4** — se o m² cresce proporcional à quantidade, a fórmula é área fixa por etiqueta.
-  Se cresce em degraus, ele monta em folhas.
-- **4 contra 5 e 6** — qual espaçamento ele assume. Se 5 × 5 com 1.000 der 3,025 m²,
-  ele usa os mesmos 5 mm. Se der 2,5 m², não considera espaçamento nenhum.
-- **7 contra 4** — se o resultado for menor para o redondo, o sistema reconhece encaixe
-  hexagonal e os 15,5% são nossos. Se for igual, redondo e quadrado custam o mesmo e não
-  adianta apertar a montagem.
+Sem faixa de desconto: 2 m² custa exatamente o dobro de 1 m².
 
----
+### Preços confirmados na loja de produção (01/12/2026)
+
+| | Folha A3 | Por m² |
+|---|---|---|
+| BOPP | R$ 5,00 | R$ 42,00 |
+| Couchê Brilho | R$ 4,20 | R$ 37,00 |
+
+Laminação brilho ou fosca: R$ 4,00 por m², +1 dia útil. Prazo de produção: 3 dias úteis.
 
 ## Pendência restante
 
-Os preços foram levantados no **ambiente de homologação** da M2 Store, conforme o próprio
-documento de origem registra. Conferir com a tabela oficial; se baterem, remover a ressalva
-das oito linhas de `precos_etiquetas.csv`.
+O campo **Quantidade** do configurador permite pedir mais de uma peça da mesma medida.
+Falta confirmar se multiplica linear ou se há desconto por volume.
 
 ## Preços em vigor
 

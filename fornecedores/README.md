@@ -112,7 +112,9 @@ Exceção única: **delivery**, quando especificado — aí é **etiqueta de pap
   (2 mm de sangria de cada peça + 1 mm de distância).
 - **Prazo**: 3 dias úteis, +1 com laminação. Algumas modalidades de frete somam mais 1 dia.
 - **Preços cheios, em vigor desde 01/12/2026.** A promoção Black Friday GR 26 venceu em 30/11.
-- Dados levantados no **ambiente de homologação** — conferir com a tabela oficial antes de passar para revenda.
+- **Preços conferidos na loja de produção** (store.m2flex.com.br, produto 35) em 01/12/2026.
+- A loja pede largura e altura da peça em metros e cobra `máx(1 m²; L × A) × preço`,
+  linear e sem desconto por volume. A montagem da faca é nossa.
 
 #### m² é mais eficiente, mas o mínimo de 1 m² decide
 
@@ -201,12 +203,11 @@ Os da Embaré são largos e rasos. Não dá para substituir um pelo outro sem te
    confirmar em qual faixa cai um pedido de exatamente 1.000 ou 10.000 unidades.
 8. **Linha "G1 5000/1000"** — registrada como 500/1.000 por coerência com os outros tamanhos. Confirmar.
 9. **Frete e prazo de produção** — não informados por nenhum dos dois.
-10. **Confirmar os preços da M2 na tabela oficial** — os valores vieram do ambiente de homologação.
+10. **Campo Quantidade do configurador** — confirmar se multiplica linear ou tem desconto.
 11. **Laminação por folha A3** — R$ 0,50 é cálculo a partir do m². Confirmar no carrinho.
 12. **Etiqueta de papel para delivery** — o Couchê Brilho serve? Confirmar se rasga como
     a aplicação de delivery exige, ou se existe outra opção na M2.
-13. **Fórmula do sistema da M2** — ele calcula o m² a partir do tamanho e da quantidade.
-    Mapear com o teste de 7 entradas em `rotulos_aproveitamento.md`.
+
 
 ## Observações contratuais (Olimac)
 

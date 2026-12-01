@@ -30,7 +30,12 @@ Nunca confundir os dois ao ler ou escrever na base de preços.
   (2 mm de sangria de cada peça + 1 mm de distância).
 - **Imposto já incluso** nos preços de revenda da M2. Sem taxa de arte, faca ou setup.
 - **Mínimo de 1 m²** na modalidade por m². Abaixo da virada, cotar por folha A3.
-- O sistema da M2 calcula o m² a partir do tamanho da peça e da quantidade informados.
+- A loja pede **largura e altura da peça em metros** e cobra
+  `máx(1 m²; largura × altura) × preço do m²`, linear, sem desconto por volume.
+  Ela não pede tamanho de etiqueta nem quantidade: **a montagem é nossa**, e o ganho de
+  encaixar melhor fica conosco. Rótulo redondo em fileiras alternadas rende 15,5% a mais.
+- Preços conferidos na loja de produção em 01/12/2026: BOPP R$ 5,00 a folha A3 e R$ 42,00
+  o m²; Couchê Brilho R$ 4,20 e R$ 37,00. Laminação R$ 4,00/m², +1 dia. Prazo 3 dias úteis.
 
 Tabelas de aproveitamento, viradas e custo por etiqueta em
 [`fornecedores/rotulos_aproveitamento.md`](fornecedores/rotulos_aproveitamento.md).
