@@ -90,59 +90,65 @@ Exceção única: **delivery**, quando especificado — aí é **etiqueta de pap
 
 #### Folha A3 (só com mídia Adesivo Brilho)
 
-| Papel | Por folha | Preço cheio |
-|---|---|---|
-| Couchê Brilho, sem laminação | R$ 3,91 | R$ 4,20 |
-| Couchê Brilho + laminação | ~R$ 4,41 | — |
-| **BOPP, sem laminação** | **R$ 4,65** | R$ 5,00 |
-| BOPP + laminação | ~R$ 5,15 | — |
+| Papel | Por folha |
+|---|---|
+| Couchê Brilho, sem laminação | R$ 4,20 |
+| Couchê Brilho + laminação | ~R$ 4,70 |
+| **BOPP, sem laminação** | **R$ 5,00** |
+| BOPP + laminação | ~R$ 5,50 |
 
 #### Por m²
 
-| Papel / mídia | Por m² | Preço cheio |
-|---|---|---|
-| Couchê Brilho + Adesivo Brilho, sem laminação | R$ 34,41 | R$ 37,00 |
-| Couchê Brilho, com laminação | R$ 38,41 | — |
-| **BOPP** (Adesivo Brilho, Transparente Brilho ou Metalizada), sem laminação | **R$ 39,06** | R$ 42,00 |
-| BOPP, com laminação | R$ 43,06 | — |
+| Papel / mídia | Por m² |
+|---|---|
+| Couchê Brilho + Adesivo Brilho, sem laminação | R$ 37,00 |
+| Couchê Brilho, com laminação | R$ 41,00 |
+| **BOPP** (Adesivo Brilho, Transparente Brilho ou Metalizada), sem laminação | **R$ 42,00** |
+| BOPP, com laminação | R$ 46,00 |
 
 - **Laminação** brilho ou fosca: R$ 4,00/m², equivalente a R$ 0,50 por folha A3. Soma +1 dia útil.
 - **Imposto incluso.** Sem taxa de arte, faca ou setup.
 - **Mínimo de 1 m²** na modalidade por m². A faca é montada por nós, com 5 mm entre peças
   (2 mm de sangria de cada peça + 1 mm de distância).
 - **Prazo**: 3 dias úteis, +1 com laminação. Algumas modalidades de frete somam mais 1 dia.
-- **Promoção Black Friday GR 26** válida até **30/11/2026 às 23:59**. Depois disso valem os preços cheios.
+- **Preços cheios, em vigor desde 01/12/2026.** A promoção Black Friday GR 26 venceu em 30/11.
 - Dados levantados no **ambiente de homologação** — conferir com a tabela oficial antes de passar para revenda.
 
-#### O m² sempre compensa mais que a folha A3
+#### m² é mais eficiente, mas o mínimo de 1 m² decide
 
-A comparação certa não é o preço da área da folha, e sim **o custo da etiqueta que sai dela**.
-
-A folha A3 tem 0,12474 m², mas você paga ela inteira e só aproveita 0,11490 m²: os 7 mm de
-margem em cada borda são área morta que entra no preço. No m² você informa largura e altura,
-então não paga margem — só o espaço de 5 mm entre as peças. Somado ao retalho que sobra
-quando a peça não preenche a folha, o m² ganha sempre:
+Em custo de material por etiqueta, o m² ganha sempre. A folha A3 tem 0,12474 m², mas você
+paga ela inteira e só aproveita 0,11490 m²: os 7 mm de margem em cada borda são área morta
+que entra no preço. Somado ao retalho que sobra quando a peça não preenche a folha:
 
 | Rótulo | Cabem na A3 | R$/etiq. via folha | R$/etiq. via m² | m² é |
 |---|---|---|---|---|
-| 2 × 2 cm | 176 | R$ 0,0264 | R$ 0,0244 | 7,6% mais barato |
-| 3 × 3 cm | 88 | R$ 0,0528 | R$ 0,0478 | 9,4% |
-| 5 × 5 cm | 35 | R$ 0,1329 | R$ 0,1182 | 11,1% |
-| 7 × 10 cm | 10 | R$ 0,4650 | R$ 0,3076 | 33,9% |
-| 10 × 15 cm | 4 | R$ 1,1625 | R$ 0,6357 | 45,3% |
-| 15 × 20 cm | 2 | R$ 2,3250 | R$ 1,2411 | 46,6% |
+| 2 × 2 cm | 176 | R$ 0,0284 | R$ 0,0262 | 7,6% mais barato |
+| 3 × 3 cm | 88 | R$ 0,0568 | R$ 0,0514 | 9,4% |
+| 5 × 5 cm | 35 | R$ 0,1429 | R$ 0,1270 | 11,1% |
+| 7 × 10 cm | 10 | R$ 0,5000 | R$ 0,3307 | 33,9% |
+| 10 × 15 cm | 4 | R$ 1,2500 | R$ 0,6836 | 45,3% |
+| 15 × 20 cm | 2 | R$ 2,5000 | R$ 1,3345 | 46,6% |
 
-Quanto maior a peça, maior o desperdício da folha e maior a vantagem do m².
+Quanto maior a peça, maior o desperdício da folha. Mesmo no melhor caso da folha — 100% da
+área útil ocupada, zero sobra — o m² sairia R$ 4,83 contra R$ 5,00.
 
-**Mesmo no melhor caso da folha** — 100% da área útil ocupada, zero sobra — o m² sairia
-R$ 4,49 contra R$ 4,65. Não existe tamanho em que a folha A3 ganhe.
+**Só que a eficiência por etiqueta não é o que você paga.** Existe **mínimo de 1 m²**:
+a modalidade começa cobrando R$ 42,00 mesmo para uma única etiqueta, o equivalente a
+8,4 folhas A3. Abaixo da virada, a folha A3 é mais barata, e por larga margem:
+
+| Tamanho | Vira em |
+|---|---|
+| 3 × 3 | 705 un |
+| 4 × 4 | 433 un |
+| 5 × 5 | 281 un |
+| 6 × 6 | 193 un |
+| 7 × 7 | 121 un |
+
+Regra prática: **pedido pequeno vai de folha A3, pedido grande vai de m².**
+Tabela completa em [`rotulos_aproveitamento.md`](rotulos_aproveitamento.md).
 
 O m² ainda tem mais opção de mídia: BOPP Transparente Brilho e Metalizada só existem nessa
 modalidade. Na folha A3 é só Adesivo Brilho.
-
-> **Confirmado: existe mínimo de 1 m².** Abaixo da virada, a folha A3 é mais barata —
-> 705 un no 3 × 3, 433 no 4 × 4, 281 no 5 × 5, 193 no 6 × 6 e 121 no 7 × 7.
-> Ver [`rotulos_aproveitamento.md`](rotulos_aproveitamento.md).
 
 #### Custo por etiqueta
 
@@ -154,8 +160,8 @@ sentidos da folha):
 python3 fornecedores/consulta.py --categoria rotulo --material BOPP --rotulo 5x5 --qtd 1000
 ```
 
-Para um rótulo de 5 × 5 cm em BOPP: 35 cabem por folha A3, a R$ 0,1329 cada — contra
-R$ 0,1182 pedindo por m². **Cotar por m².**
+Para um rótulo de 5 × 5 cm em BOPP: 35 cabem por folha A3, a R$ 0,1429 cada — contra
+R$ 0,1270 pedindo por m², **desde que o pedido passe da virada** (281 un no 5 × 5).
 
 A tabela pronta de 3 × 3 a 7 × 7, redondo e quadrado, está em
 [`rotulos_aproveitamento.md`](rotulos_aproveitamento.md).

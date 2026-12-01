@@ -1,7 +1,7 @@
 # Rótulos M2 — aproveitamento e custo por etiqueta
 
 Quantos rótulos cabem por m² e quanto custa cada um, de 3×3 a 7×7 cm.
-Base: BOPP, impressão digital 4/0, meio corte + depilado.
+Base: BOPP, impressão digital 4/0, meio corte + depilado. Preços cheios, em vigor desde 01/12/2026.
 
 ## Regras confirmadas com a Juliana
 
@@ -35,16 +35,19 @@ mesmos 5 mm entre peças.
 
 ## Onde vira de folha para m²
 
-Com mínimo de 1 m², a modalidade m² começa cobrando R$ 39,06 mesmo para uma etiqueta —
+Com mínimo de 1 m², a modalidade m² começa cobrando R$ 42,00 mesmo para uma etiqueta —
 o equivalente a 8,4 folhas A3. Abaixo da virada, a folha é sempre mais barata.
 
 | Tamanho | **Vira em** | Na virada: A3 | Na virada: m² |
 |---|---|---|---|
-| 3 × 3 | 705 un | R$ 41,85 | R$ 39,06 |
-| 4 × 4 | 433 un | R$ 41,85 | R$ 39,06 |
-| 5 × 5 | 281 un | R$ 41,85 | R$ 39,06 |
-| 6 × 6 | 193 un | R$ 41,85 | R$ 39,06 |
-| 7 × 7 | 121 un | R$ 41,85 | R$ 39,06 |
+| 3 × 3 | 705 un | R$ 45,00 | R$ 42,00 |
+| 4 × 4 | 433 un | R$ 45,00 | R$ 42,00 |
+| 5 × 5 | 281 un | R$ 45,00 | R$ 42,00 |
+| 6 × 6 | 193 un | R$ 45,00 | R$ 42,00 |
+| 7 × 7 | 121 un | R$ 45,00 | R$ 42,00 |
+
+As viradas não mudaram com o fim da promoção: a razão entre o m² e a folha continua
+exatamente 8,40 (R$ 42,00 ÷ R$ 5,00, antes R$ 39,06 ÷ R$ 4,65).
 
 Quanto maior a etiqueta, mais cedo o m² passa a compensar — porque cabem menos por folha.
 
@@ -52,18 +55,16 @@ Quanto maior a etiqueta, mais cedo o m² passa a compensar — porque cabem meno
 
 | | 3 × 3 | 4 × 4 | 5 × 5 | 6 × 6 | 7 × 7 |
 |---|---|---|---|---|---|
-| **100 un** | A3 R$ 0,0930 | A3 R$ 0,0930 | A3 R$ 0,1395 | A3 R$ 0,2325 | A3 R$ 0,3255 |
-| **250 un** | A3 R$ 0,0558 | A3 R$ 0,0930 | A3 R$ 0,1488 | m² R$ 0,1650 | m² R$ 0,2197 |
-| **500 un** | A3 R$ 0,0558 | m² R$ 0,0791 | m² R$ 0,1182 | m² R$ 0,1650 | m² R$ 0,2197 |
-| **1.000 un** | m² R$ 0,0478 | m² R$ 0,0791 | m² R$ 0,1182 | m² R$ 0,1650 | m² R$ 0,2197 |
-| **5.000 un** | m² R$ 0,0478 | m² R$ 0,0791 | m² R$ 0,1182 | m² R$ 0,1650 | m² R$ 0,2197 |
+| **100 un** | A3 R$ 0,1000 | A3 R$ 0,1000 | A3 R$ 0,1500 | A3 R$ 0,2500 | A3 R$ 0,3500 |
+| **250 un** | A3 R$ 0,0600 | A3 R$ 0,1000 | A3 R$ 0,1600 | m² R$ 0,1774 | m² R$ 0,2362 |
+| **500 un** | A3 R$ 0,0600 | m² R$ 0,0851 | m² R$ 0,1270 | m² R$ 0,1774 | m² R$ 0,2362 |
+| **1.000 un** | m² R$ 0,0515 | m² R$ 0,0851 | m² R$ 0,1270 | m² R$ 0,1774 | m² R$ 0,2362 |
+| **5.000 un** | m² R$ 0,0515 | m² R$ 0,0851 | m² R$ 0,1270 | m² R$ 0,1774 | m² R$ 0,2362 |
 
-A modalidade indicada é a mais barata em cada caso. Preços da promoção, válidos até 30/11.
+A modalidade indicada é a mais barata em cada caso.
 
-**Piso de custo por etiqueta** (m², acima da virada, promoção):
-3 × 3 → R$ 0,0478 · 4 × 4 → R$ 0,0791 · 5 × 5 → R$ 0,1182 · 6 × 6 → R$ 0,1650 · 7 × 7 → R$ 0,2197
-
-A partir de 01/12, com o preço cheio de R$ 42,00/m², some 7,5% a todos eles.
+**Piso de custo por etiqueta** (m², acima da virada):
+3 × 3 → R$ 0,0515 · 4 × 4 → R$ 0,0851 · 5 × 5 → R$ 0,1270 · 6 × 6 → R$ 0,1774 · 7 × 7 → R$ 0,2362
 
 ---
 
@@ -74,11 +75,11 @@ em meio passo. Isso rende **15,5% a mais** por m²:
 
 | Tamanho | Grade | Hexagonal | Custo/etiq. em grade | Custo/etiq. em hexagonal |
 |---|---|---|---|---|
-| 3 × 3 | 816/m² | 942/m² | R$ 0,0478 | R$ 0,0414 |
-| 4 × 4 | 494/m² | 570/m² | R$ 0,0791 | R$ 0,0685 |
-| 5 × 5 | 331/m² | 382/m² | R$ 0,1182 | R$ 0,1023 |
-| 6 × 6 | 237/m² | 273/m² | R$ 0,1650 | R$ 0,1429 |
-| 7 × 7 | 178/m² | 205/m² | R$ 0,2197 | R$ 0,1903 |
+| 3 × 3 | 816/m² | 942/m² | R$ 0,0515 | R$ 0,0446 |
+| 4 × 4 | 494/m² | 570/m² | R$ 0,0851 | R$ 0,0737 |
+| 5 × 5 | 331/m² | 382/m² | R$ 0,1270 | R$ 0,1100 |
+| 6 × 6 | 237/m² | 273/m² | R$ 0,1774 | R$ 0,1536 |
+| 7 × 7 | 178/m² | 205/m² | R$ 0,2362 | R$ 0,2046 |
 
 **Mas o ganho só é real se o sistema cobrar pela montagem, e não pela fórmula dele.**
 Se o sistema calcula o m² a partir do tamanho da peça e da quantidade, ele provavelmente
@@ -124,7 +125,16 @@ Os preços foram levantados no **ambiente de homologação** da M2 Store, confor
 documento de origem registra. Conferir com a tabela oficial; se baterem, remover a ressalva
 das oito linhas de `precos_etiquetas.csv`.
 
-## Alerta de prazo
+## Preços em vigor
 
-Promoção **Black Friday GR 26 até 30/11/2026, 23:59**. Fechamento em dezembro usa o preço
-cheio: BOPP passa de R$ 39,06 para R$ 42,00 o m², e de R$ 4,65 para R$ 5,00 a folha A3.
+A promoção **Black Friday GR 26 venceu em 30/11/2026, 23:59**. Desde 01/12 valem os preços
+cheios, já aplicados em toda esta página e em `precos_etiquetas.csv`:
+
+| | Folha A3 | Por m² |
+|---|---|---|
+| BOPP sem laminação | R$ 5,00 | R$ 42,00 |
+| BOPP com laminação | R$ 5,50 | R$ 46,00 |
+| Couchê Brilho sem laminação | R$ 4,20 | R$ 37,00 |
+| Couchê Brilho com laminação | R$ 4,70 | R$ 41,00 |
+
+Se a M2 lançar nova campanha, atualizar aqui e no CSV.

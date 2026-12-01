@@ -19,8 +19,9 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 
 # Padrao de montagem de folha da skill faca-de-corte-m2
 A3_L, A3_A = 29.7, 42.0      # cm
-MARGEM = 0.7                 # cm em cada borda
-ESPACO = 0.5                 # cm entre pecas
+MARGEM = 0.7                 # cm em cada borda da folha
+ESPACO = 0.5                 # cm entre pecas (2 mm de sangria de cada peca + 1 mm)
+MIN_M2 = 1.0                 # minimo cobrado na modalidade por m2
 
 
 def carregar():
@@ -142,10 +143,16 @@ def main():
                 unidade = r.get("unidade_venda")
                 preco = float(r["preco_unit_brl"])
                 if unidade == "folha A3":
-                    por_etiqueta = preco / cabem
+                    if args.qtd:
+                        por_etiqueta = math.ceil(args.qtd / cabem) * preco / args.qtd
+                    else:
+                        por_etiqueta = preco / cabem
                     base = f"{cabem} por folha"
                 elif unidade == "m2":
-                    por_etiqueta = preco * area_peca
+                    if args.qtd:
+                        por_etiqueta = max(MIN_M2, area_peca * args.qtd) * preco / args.qtd
+                    else:
+                        por_etiqueta = preco * area_peca
                     base = f"{area_peca*1e4:.1f} cm2 por etiqueta"
                 else:
                     continue
@@ -155,19 +162,44 @@ def main():
                         folhas = math.ceil(args.qtd / cabem)
                         extra = f"  {folhas} folhas = R$ {brl(folhas * preco)}"
                     else:
-                        m2 = area_peca * args.qtd
-                        extra = f"  {m2:.2f} m2 = R$ {brl(m2 * preco)}"
+                        bruto = area_peca * args.qtd
+                        m2 = max(MIN_M2, bruto)
+                        piso = " (minimo)" if m2 > bruto else ""
+                        extra = f"  {m2:.2f} m2{piso} = R$ {brl(m2 * preco)}"
                 print(
                     f"  {r['produto'][:44]:<44} {unidade:<9} R$ {brl(por_etiqueta):>7} /etiq "
                     f"({base}){extra}"
                 )
 
-            print()
-            print(
-                "Lembrete: por m2 voce nao paga a margem de 7 mm nem o retalho que sobra "
-                "da folha.\n  O m2 sai mais barato em qualquer tamanho - confirmar so se "
-                "a M2 cobra um minimo de m2."
-            )
+            if args.qtd:
+                candidatos = [
+                    (
+                        max(MIN_M2, area_peca * args.qtd) * float(r["preco_unit_brl"])
+                        if r.get("unidade_venda") == "m2"
+                        else math.ceil(args.qtd / cabem) * float(r["preco_unit_brl"]),
+                        r,
+                    )
+                    for r in linhas
+                    if r.get("unidade_venda") in ("m2", "folha A3")
+                    and ("lamina" in r["produto"].lower()) == any(
+                        "lamina" in x["produto"].lower() for x in linhas[:1]
+                    )
+                ]
+                sem_lam = [
+                    c for c in candidatos if "lamina" not in c[1]["produto"].lower()
+                ]
+                if sem_lam:
+                    total, melhor = min(sem_lam, key=lambda c: c[0])
+                    print()
+                    print(
+                        f"Mais barato para {args.qtd} un: "
+                        f"{melhor.get('unidade_venda')} - R$ {brl(total)} "
+                        f"(R$ {brl(total/args.qtd)} por etiqueta)."
+                    )
+                    print(
+                        f"  A modalidade por m2 cobra no minimo {MIN_M2:.0f} m2, "
+                        "entao em pedido pequeno a folha A3 ganha."
+                    )
 
     # --- custo total, so para itens vendidos por unidade ---
     if args.qtd:
