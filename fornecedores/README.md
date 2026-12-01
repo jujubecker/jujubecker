@@ -11,7 +11,8 @@ relacionados. Atualizada manualmente conforme chegam novas propostas.
 | `precos_embalagens.csv` | Preços de sacos e sacolas, por produto e faixa de quantidade |
 | `precos_etiquetas.csv` | Preços de etiquetas e rótulos — mesmo esquema de colunas |
 | `rotulos_aproveitamento.md` | Quantos rótulos cabem por m² e custo por etiqueta, de 3×3 a 7×7 |
-| `consulta.py` | Script de consulta: lê todos os `precos_*.csv` e ordena por preço unitário |
+| `consulta.py` | Consulta de preços: lê todos os `precos_*.csv` e ordena por preço unitário |
+| `orcamento.py` | **Orçador de etiquetas**: aproveitamento, modalidade mais barata e custo total |
 
 ## Como usar
 
@@ -26,6 +27,17 @@ python3 fornecedores/consulta.py --qtd 5000 --tamanho GG
 ```bash
 python3 fornecedores/consulta.py --categoria rotulo --material BOPP
 ```
+
+Orçamento completo de etiquetas, um argumento por item (`LARGURAxALTURA:QUANTIDADE` em cm):
+
+```bash
+python3 fornecedores/orcamento.py 5x5:10000 4x4:10000 3x3:10000
+```
+
+Opções: `--redondo` (encaixe alternado, +15,5% de aproveitamento), `--material couche`,
+`--laminacao`, `--margem PCT`. O script lê os preços de `precos_etiquetas.csv`, calcula
+quantas peças cabem por m² e por folha A3, escolhe a modalidade mais barata em cada item
+e aplica o mínimo de 1 m².
 
 ## Dicionário de campos — `precos_embalagens.csv`
 

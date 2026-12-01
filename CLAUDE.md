@@ -41,6 +41,26 @@ Nunca confundir os dois ao ler ou escrever na base de preços.
 Tabelas de aproveitamento, viradas e custo por etiqueta em
 [`fornecedores/rotulos_aproveitamento.md`](fornecedores/rotulos_aproveitamento.md).
 
+### Pedido de orçamento de etiqueta — rodar sempre o script
+
+Quando a Juliana pedir orçamento, custo ou preço de etiqueta/rótulo em qualquer formulação
+("preciso de um orçamento de 10.000 etiquetas 5x5, 4x4 e 3x3", "quanto custa 500 rótulos
+redondos de 7 cm", "quanto sai 2.000 em couchê laminado"), **rodar
+`fornecedores/orcamento.py` e responder com o resultado dele.** Nunca calcular de cabeça,
+nunca responder só com a tabela estática — o script lê os preços vigentes da base, escolhe
+a modalidade mais barata item a item e aplica o mínimo de 1 m².
+
+```bash
+python3 fornecedores/orcamento.py 5x5:10000 4x4:10000 3x3:10000
+```
+
+Sintaxe: um argumento por item, no formato `LARGURAxALTURA:QUANTIDADE` em cm.
+Opções: `--redondo` (encaixe alternado, +15,5%), `--material couche` (padrão é bopp),
+`--laminacao`, `--margem PCT` (acrescenta o preço de venda).
+
+Aplicar os padrões sem perguntar: **BOPP, quadrado, sem laminação**. Só perguntar se ela
+disser "redondo" sem a medida, ou se o pedido for de delivery sem dizer o material.
+
 ### Faca de corte
 
 Para facas de corte existe a skill `faca-de-corte-m2`, no padrão de produção da M2 Flex.
