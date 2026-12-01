@@ -31,7 +31,8 @@ Nunca confundir os dois ao ler ou escrever na base de preços.
 - **Imposto já incluso** nos preços de revenda da M2. Sem taxa de arte, faca ou setup.
 - **Mínimo de 1 m²** na modalidade por m². Abaixo da virada, cotar por folha A3.
 - A loja pede **largura e altura da peça em metros** e cobra
-  `máx(1 m²; largura × altura) × preço do m²`, linear, sem desconto por volume.
+  `máx(1 m²; quantidade × largura × altura) × preço do m²`. O mínimo de 1 m² vale para a
+  área total do item, não por peça. Linear, sem desconto por volume em nenhuma modalidade.
   Ela não pede tamanho de etiqueta nem quantidade: **a montagem é nossa**, e o ganho de
   encaixar melhor fica conosco. Rótulo redondo em fileiras alternadas rende 15,5% a mais.
 - Preços conferidos na loja de produção em 01/12/2026: BOPP R$ 5,00 a folha A3 e R$ 42,00

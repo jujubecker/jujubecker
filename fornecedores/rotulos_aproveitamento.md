@@ -102,9 +102,22 @@ Medidas testadas no configurador do produto 35, em BOPP Adesivo Brilho 4/0:
 | 0,10 × 0,10 m | 0,0100 | R$ 42,00 |
 | 2,00 × 1,00 m | 2,0000 | R$ 84,00 |
 
-> **cobrado = máx(1 m²; largura × altura) × preço do m²**
+O campo **Quantidade** multiplica peças da mesma medida, e o mínimo vale para a área
+**total** do item, não por peça:
 
-Sem faixa de desconto: 2 m² custa exatamente o dobro de 1 m².
+| Pedido | Área total | Cobrado |
+|---|---|---|
+| 1 peça de 0,50 × 0,50 m | 0,25 m² | R$ 42,00 |
+| 2 peças de 0,50 × 0,50 m | 0,50 m² | R$ 42,00 |
+| 4 peças de 0,50 × 0,50 m | 1,00 m² | R$ 42,00 |
+| 5 peças de 1,00 × 1,00 m | 5,00 m² | R$ 210,00 |
+| 10 peças de 1,00 × 1,00 m | 10,00 m² | R$ 420,00 |
+
+> **cobrado = máx(1 m²; quantidade × largura × altura) × preço do m²**
+
+Sem faixa de desconto em lugar nenhum: 2 m² custa exatamente o dobro de 1 m², e 100 folhas
+A3 custam 100 × R$ 5,00. Fracionar em várias peças não penaliza — quatro peças de 0,25 m²
+custam o mesmo que uma de 1 m².
 
 ### Preços confirmados na loja de produção (01/12/2026)
 
@@ -115,10 +128,11 @@ Sem faixa de desconto: 2 m² custa exatamente o dobro de 1 m².
 
 Laminação brilho ou fosca: R$ 4,00 por m², +1 dia útil. Prazo de produção: 3 dias úteis.
 
-## Pendência restante
+## Consequência para a precificação
 
-O campo **Quantidade** do configurador permite pedir mais de uma peça da mesma medida.
-Falta confirmar se multiplica linear ou se há desconto por volume.
+Como o custo de material é estritamente proporcional, **qualquer desconto por volume dado
+ao cliente sai inteiro da margem** — não existe ganho de escala a repassar. O único ganho
+real de escala está em diluir o mínimo de 1 m²: abaixo dele, cada etiqueta a mais é de graça.
 
 ## Preços em vigor
 
