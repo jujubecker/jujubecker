@@ -1,7 +1,7 @@
 # Pedidos de cotação — praia Maragogi
 
 Mensagens prontas para enviar aos 8 fornecedores da planilha `Fornecedores_Praia_Maragogi`.
-Montadas em 02/12/2026.
+Atualizado em 02/12/2026.
 
 ## Pedido
 
@@ -12,168 +12,198 @@ Montadas em 02/12/2026.
 | Toalha personalizada | 60 | 0,76 × 1,52 m, estampa personalizada |
 
 **Entrega:** Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000
+**Data de entrega:** 26/12/2026
+**Contato:** Juliana Becker · julianadetommaso10@gmail.com
 
-## Antes de enviar — preencher
+Pedir em todas: **orçamento, prazo e referências.** Sem peça piloto — não há tempo hábil.
 
-1. **`[DATA DE ENTREGA]`** — não está na planilha e é o dado mais crítico. A Aspen já declara
-   15 dias úteis de produção mais transporte. Sem data, ninguém consegue confirmar atendimento.
-2. **`[EMPRESA]` e `[TELEFONE]`** na assinatura.
-3. **Não citar o cliente final nem as marcas** (as que aparecem na planilha Mil Sorrisos).
-   Os textos abaixo já estão escritos sem nomear ninguém.
+---
 
-## Observação sobre as medidas
+## ⚠ O prazo não fecha pela via normal
 
-As medidas de toalha, cadeira e guarda-sol vieram marcadas como **estimadas** na planilha,
-calculadas a partir da escala das fotos. Por isso todos os textos pedem a medida desejada
-**e a medida padrão do fornecedor** — produto padrão sai mais barato e mais rápido que
-medida sob encomenda.
+De 03/12 a 26/12 há **16 dias úteis** (o Natal, 25/12, é feriado).
+
+A Aspen declara **15 dias úteis de produção** após arte aprovada **e** pagamento, mais
+transporte. Para caber em 26/12, a arte e o pagamento teriam que estar fechados **até
+03/12 com zero dia de transporte** — o que não existe para uma entrega em Maragogi.
+Reservando 3 dias úteis de frete, já faltam 2 dias úteis.
+
+Dois agravantes: **26/12 é um sábado**, e cai logo depois do Natal, quando as
+transportadoras reduzem o ritmo.
+
+Por isso os textos abaixo **abrem pela data** e pedem que o fornecedor responda mesmo que
+não consiga atender — assim dá para descartar rápido e sobra tempo de procurar alternativa.
+Também perguntam diretamente por **produção expressa** e por **produto de pronta-entrega**
+com personalização mais simples, que é o caminho realista nesse prazo.
+
+Vale confirmar com o cliente se 26/12 é a data do evento ou a data desejada de chegada,
+e se há folga.
 
 ---
 
 # A. Cadeiras e guarda-sóis
 
-Para: **Maria Pumar** · leads.in@mariapumar.com.br · WhatsApp (21) 99803-4328
-Para: **Verão Verão** · promocional@veraoverao.com.br · (21) 3860-3257
-Por WhatsApp: **Nordeste Guarda-Sóis** (81) 99614-0888 · **Sol e Sal** (81) 98232-0115 ·
-**JampaBeach** (81) 98792-8975
+**E-mail:** Maria Pumar · leads.in@mariapumar.com.br
+**E-mail:** Verão Verão · promocional@veraoverao.com.br
+**WhatsApp:** Nordeste Guarda-Sóis (81) 99614-0888 · Sol e Sal (81) 98232-0115 ·
+JampaBeach (81) 98792-8975 · Maria Pumar (21) 99803-4328
 
-**Assunto:** Cotação — 10 cadeiras de praia e 10 guarda-sóis personalizados (entrega em Maragogi/AL)
+**Assunto:** URGENTE — cotação de 10 cadeiras de praia e 10 guarda-sóis personalizados, entrega 26/12 em Maragogi/AL
 
 > Olá, bom dia.
 >
-> Gostaria de uma cotação para um pedido de cadeiras de praia e guarda-sóis personalizados:
+> Preciso de uma cotação com entrega em **26/12/2026**, em Maragogi/AL. Sei que o prazo é
+> curto, então já adianto: **se não for viável para vocês, me avisem mesmo assim**, para eu
+> não deixar vocês esperando — e, se possível, me digam qual seria a data mais próxima.
 >
-> **10 cadeiras de praia personalizadas**
-> Estrutura de alumínio, com lona ou tela personalizada no encosto — e no assento também,
-> se for possível. A área de impressão do encosto que estimamos é de cerca de 45 × 35 cm.
+> **O pedido:**
 >
-> **10 guarda-sóis personalizados**
-> Diâmetro de 2,00 m aberto, tecido personalizado com nossa arte, com haste e base.
+> **10 cadeiras de praia personalizadas** — estrutura de alumínio, com lona ou tela
+> personalizada no encosto, e no assento também se for possível. A área de impressão do
+> encosto que estimamos é de cerca de 45 × 35 cm.
 >
-> Para fechar o orçamento, preciso das seguintes informações:
+> **10 guarda-sóis personalizados** — 2,00 m de diâmetro aberto, tecido personalizado com
+> nossa arte, com haste e base.
 >
-> 1. Preço unitário de cada item nessa quantidade, e se há pedido mínimo acima dela
-> 2. Medidas padrão de vocês e área útil de impressão de cada produto
-> 3. Técnica de personalização disponível (serigrafia, sublimação, impressão digital) e
->    limite de cores
-> 4. Prazo de produção a partir da aprovação da arte
-> 5. Frete e prazo de entrega para Maragogi/AL, CEP 57955-000
-> 6. Formato de arquivo que vocês precisam para a arte
-> 7. Condições de pagamento
-> 8. Possibilidade de peça piloto antes da produção
+> **Entrega:** Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000, até 26/12/2026.
 >
-> A entrega é em **Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000**, e
-> precisamos do material até **[DATA DE ENTREGA]**. Se esse prazo não for viável, me diga
-> qual seria a data mais próxima possível.
+> **O que preciso receber:**
 >
-> Fico no aguardo. Obrigada!
+> 1. **Orçamento** — preço unitário de cada item nessa quantidade, frete até Maragogi e
+>    condições de pagamento
+> 2. **Prazo** — produção a partir da aprovação da arte, mais o transporte, com a data de
+>    chegada prevista. Se houver **produção expressa**, me digam o custo adicional
+> 3. **Referências** — trabalhos semelhantes que vocês já fizeram, fotos ou clientes
+>
+> Também me ajuda saber:
+>
+> - Medidas padrão de vocês e a área útil de impressão de cada produto
+> - Técnica de personalização disponível e limite de cores
+> - Se existe **produto de pronta-entrega** que aceite uma personalização mais simples e
+>   caiba nesse prazo
+> - Formato de arquivo necessário para a arte
+>
+> Não haverá peça piloto — não há tempo hábil para o envio e o retorno.
+>
+> Fico no aguardo, e agradeço desde já a agilidade.
 >
 > Juliana Becker
-> [EMPRESA]
-> [TELEFONE]
+> julianadetommaso10@gmail.com
+> [WHATSAPP]
 
 ---
 
 # B. Toalhas
 
-Para: **Aspen Estamparia** · contato@aspenestamparia.com · WhatsApp (21) 96924-1265
-Para: **Positiva Brindes** · contato@brindespersonalizadosrj.com.br · (21) 97719-6443
+**E-mail:** Aspen Estamparia · contato@aspenestamparia.com · WhatsApp (21) 96924-1265
+**E-mail:** Positiva Brindes · contato@brindespersonalizadosrj.com.br · WhatsApp (21) 97719-6443
 
-**Assunto:** Cotação — 60 toalhas de praia personalizadas (entrega em Maragogi/AL)
+**Assunto:** URGENTE — cotação de 60 toalhas de praia personalizadas, entrega 26/12 em Maragogi/AL
 
 > Olá, bom dia.
 >
-> Gostaria de uma cotação para **60 toalhas de praia personalizadas**, com estampa
-> da nossa arte.
+> Preciso de uma cotação de **60 toalhas de praia personalizadas** com entrega em
+> **26/12/2026**, em Maragogi/AL. O prazo é curto, então já adianto: **se não for viável,
+> me avisem mesmo assim**, para eu não deixar vocês esperando — e, se possível, me digam
+> qual seria a data mais próxima.
 >
-> A medida que temos como referência é de **0,76 × 1,52 m**, mas ela é uma estimativa —
-> se vocês trabalham com uma medida padrão próxima disso, me diga qual é e o preço dela,
-> porque provavelmente compensa mais.
+> A medida de referência é **0,76 × 1,52 m**, mas é uma estimativa. Se vocês têm uma medida
+> padrão próxima disso, me digam qual é e o preço dela — provavelmente compensa mais, em
+> preço e em prazo.
 >
-> Preciso das seguintes informações:
+> **Entrega:** Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000, até 26/12/2026.
 >
-> 1. Preço unitário para 60 unidades
-> 2. Medidas padrão disponíveis e o preço de cada uma
-> 3. Composição e gramatura do tecido
-> 4. Se a estampa é total (toda a peça) e se há limite de cores
-> 5. Prazo de produção a partir da aprovação da arte e do pagamento
-> 6. Frete e prazo de entrega para Maragogi/AL, CEP 57955-000
-> 7. Formato de arquivo necessário para a arte
-> 8. Condições de pagamento
-> 9. Possibilidade e custo de peça piloto
+> **O que preciso receber:**
 >
-> A entrega é em **Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000**, e
-> precisamos do material até **[DATA DE ENTREGA]**. Se esse prazo não for viável, me diga
-> qual seria a data mais próxima possível.
+> 1. **Orçamento** — preço unitário para 60 unidades, frete até Maragogi e condições de
+>    pagamento
+> 2. **Prazo** — produção a partir da aprovação da arte e do pagamento, mais o transporte,
+>    com a data de chegada prevista. Se houver **produção expressa**, me digam o custo
+> 3. **Referências** — trabalhos semelhantes já feitos, fotos ou clientes
 >
-> Fico no aguardo. Obrigada!
+> Também me ajuda saber:
+>
+> - Medidas padrão disponíveis e o preço de cada uma
+> - Composição e gramatura do tecido
+> - Se a estampa é total e se há limite de cores
+> - Formato de arquivo necessário para a arte
+>
+> Não haverá peça piloto — não há tempo hábil para o envio e o retorno.
+>
+> Fico no aguardo, e agradeço desde já a agilidade.
 >
 > Juliana Becker
-> [EMPRESA]
-> [TELEFONE]
+> julianadetommaso10@gmail.com
+> [WHATSAPP]
 
 ---
 
 # C. Kapri Lonas — mensagem diferente
 
-Para: **Kapri Lonas** · vendas@kaprilonas.com.br · WhatsApp (82) 99174-0312 · (82) 3317-8988
+**E-mail:** vendas@kaprilonas.com.br · WhatsApp (82) 99174-0312 · (82) 3317-8988
 
-A planilha registra que a Kapri aparece como fornecedora de **materiais** (telas e lonas),
-e que **não está confirmado se ela entrega produto acabado**. Por isso a primeira pergunta
-é essa — não adianta pedir cotação de cadeira pronta antes de saber.
+A planilha registra a Kapri como fornecedora de **materiais** (telas e lonas), sem confirmar
+se entrega produto acabado. Por isso a primeira pergunta é essa. E ela é de **Maceió**, a
+mais perto de Maragogi de toda a lista — o que nesse prazo pesa muito.
 
-**Assunto:** Cadeiras de praia e guarda-sóis personalizados — vocês fornecem produto acabado?
+**Assunto:** URGENTE — cadeiras de praia e guarda-sóis personalizados para 26/12 em Maragogi: vocês fornecem produto acabado?
 
 > Olá, bom dia.
 >
-> Estou montando um pedido de **10 cadeiras de praia** e **10 guarda-sóis personalizados**
-> para entrega em Maragogi/AL, e encontrei vocês como fornecedores de telas e lonas.
+> Preciso de **10 cadeiras de praia** e **10 guarda-sóis personalizados** entregues em
+> **Maragogi/AL até 26/12/2026**, e encontrei vocês como fornecedores de telas e lonas.
+> Como vocês são de Maceió, a proximidade pode ser decisiva nesse prazo.
 >
-> Antes de detalhar o pedido, preciso saber de uma coisa: vocês fornecem o **produto
-> acabado** — cadeira montada e guarda-sol montado, com a personalização — ou trabalham
-> só com o material?
+> Antes de detalhar: vocês fornecem o **produto acabado** — cadeira e guarda-sol montados,
+> já personalizados — ou trabalham só com o material?
 >
-> **Se fornecem o produto acabado**, me diga por favor o preço unitário nessa quantidade,
-> as medidas padrão, a técnica de personalização, o prazo de produção e o frete para
-> Maragogi/AL, CEP 57955-000.
+> **Se fornecem o produto acabado**, preciso de **orçamento** (preço unitário, frete e
+> pagamento), **prazo** até a entrega em Maragogi e **referências** de trabalhos parecidos.
 >
-> **Se trabalham só com material**, também me interessa: nesse caso me diga o preço da tela
-> personalizada para encosto de cadeira (cerca de 45 × 35 cm) e da lona para guarda-sol de
-> 2,00 m de diâmetro, e se vocês indicam alguém que faça a montagem na região.
+> **Se trabalham só com material**, também me interessa: o preço da tela personalizada para
+> encosto de cadeira (cerca de 45 × 35 cm) e da lona para guarda-sol de 2,00 m de diâmetro,
+> o prazo, e se vocês indicam alguém na região que faça a montagem.
 >
-> Como vocês são de Maceió, a proximidade com Maragogi pode fazer diferença no frete e no
-> prazo — por isso o contato.
+> **Entrega:** Rua da Praia, 632, Barra Grande, Maragogi/AL, CEP 57955-000.
 >
-> Fico no aguardo. Obrigada!
+> Se o prazo não for viável, me avisem mesmo assim — e, se puderem, me digam qual seria a
+> data mais próxima possível.
+>
+> Fico no aguardo, e agradeço desde já a agilidade.
 >
 > Juliana Becker
-> [EMPRESA]
-> [TELEFONE]
+> julianadetommaso10@gmail.com
+> [WHATSAPP]
 
 ---
 
 # Controle de envio
 
-| Fornecedor | Produto | Canal | Enviado | Resposta |
-|---|---|---|---|---|
-| Maria Pumar | Cadeiras e guarda-sóis | E-mail | ☐ | |
-| Verão Verão | Cadeiras e guarda-sóis | E-mail | ☐ | |
-| Nordeste Guarda-Sóis | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
-| Sol e Sal | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
-| JampaBeach | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
-| Aspen Estamparia | Toalhas | E-mail | ☐ | |
-| Positiva Brindes | Toalhas | E-mail | ☐ | |
-| Kapri Lonas | A confirmar | E-mail | ☐ | |
+| Fornecedor | Onde fica | Produto | Canal | Enviado | Resposta |
+|---|---|---|---|---|---|
+| Kapri Lonas | Maceió/AL | A confirmar | E-mail + WhatsApp | ☐ | |
+| Nordeste Guarda-Sóis | Recife/PE | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
+| Sol e Sal | Recife/PE | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
+| JampaBeach | Recife/PE | Cadeiras e guarda-sóis | WhatsApp | ☐ | |
+| Maria Pumar | Mesquita/RJ | Cadeiras e guarda-sóis | E-mail | ☐ | |
+| Verão Verão | Rio de Janeiro/RJ | Cadeiras e guarda-sóis | E-mail | ☐ | |
+| Aspen Estamparia | Rio de Janeiro/RJ | Toalhas | E-mail | ☐ | |
+| Positiva Brindes | Rio de Janeiro/RJ | Toalhas | E-mail | ☐ | |
+
+Ordenado por distância de Maragogi. **Começar pelos de cima**: no prazo de 26/12 o frente
+Maceió → Maragogi (cerca de 130 km) e Recife → Maragogi (cerca de 230 km) valem mais que
+qualquer diferença de preço de um fornecedor do Rio.
 
 ## Pontos de atenção por fornecedor (da planilha)
 
-- **Verão Verão** — o guarda-sol promocional aparece indisponível no site. Perguntar se
-  produz sob encomenda. A Cadeira Ipanema tem preço de referência de R$ 250/un
-  (ou R$ 225 na transferência anunciada), **sem personalização e sem frete**.
+- **Verão Verão** — guarda-sol promocional aparece indisponível no site. A Cadeira Ipanema
+  tem referência de R$ 250/un (ou R$ 225 na transferência anunciada), **sem personalização
+  e sem frete**.
 - **Sol e Sal** — site exibiu suspensão numa consulta. Validar se estão atendendo.
-- **JampaBeach** — validar o representante de Recife. Contato em João Pessoa: (83) 98690-2673.
-- **Nordeste Guarda-Sóis** — telefone alternativo (81) 99776-0023. Trabalham com guarda-sóis
-  de 1,60 / 1,80 / 2 m, então o de 2 m pedido existe no catálogo.
-- **Aspen** — mínimo de 30 unidades (o pedido de 60 passa). Frete FOB por conta do cliente.
-- **Positiva** — o site diverge entre mínimo de 10 e de 30 unidades. Estampa total não
+- **JampaBeach** — validar o representante de Recife. João Pessoa: (83) 98690-2673.
+- **Nordeste Guarda-Sóis** — telefone alternativo (81) 99776-0023. Catálogo tem guarda-sol
+  de 1,60 / 1,80 / 2 m, então a medida pedida existe.
+- **Aspen** — mínimo de 30 unidades (as 60 passam). Frete FOB por conta do cliente.
+  **15 dias úteis de produção não cabem em 26/12.**
+- **Positiva** — site diverge entre mínimo de 10 e de 30 unidades. Estampa total não
   confirmada.
