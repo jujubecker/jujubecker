@@ -41,6 +41,17 @@ Nunca confundir os dois ao ler ou escrever na base de preços.
 Tabelas de aproveitamento, viradas e custo por etiqueta em
 [`fornecedores/rotulos_aproveitamento.md`](fornecedores/rotulos_aproveitamento.md).
 
+### Sacolas — dois bloqueios de prazo na Olimac
+
+- A proposta 12716 da Olimac **venceu em 25/11/2026**. Revalidar antes de usar em orçamento.
+- A janela de aprovação para entrega em dezembro fechou em 24/11: **aprovação feita agora
+  entra na grade de produção de janeiro.** Se o cliente precisa em dezembro, é Embaré.
+- Da Embaré falta o preço da versão **sacola com alça**, que é o número comparável, além de
+  gramatura, impressão, imposto e prazo. Sem ele, não afirmar que a Embaré é mais barata.
+
+Comparativo completo em
+[`fornecedores/comparativo_sacolas.md`](fornecedores/comparativo_sacolas.md).
+
 ### Pedido de orçamento de etiqueta — rodar sempre o script
 
 Quando a Juliana pedir orçamento, custo ou preço de etiqueta/rótulo em qualquer formulação
