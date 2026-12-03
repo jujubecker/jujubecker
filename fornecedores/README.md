@@ -12,6 +12,7 @@ relacionados. Atualizada manualmente conforme chegam novas propostas.
 | `precos_etiquetas.csv` | Preços de etiquetas e rótulos — mesmo esquema de colunas |
 | `rotulos_aproveitamento.md` | Quantos rótulos cabem por m² e custo por etiqueta, de 3×3 a 7×7 |
 | `comparativo_sacolas.md` | Embaré × Olimac: preço, qualidade documentada, prazo e quando usar cada um |
+| `solicitacao_sacolas_kraft.md` | Modelo de pedido de cotação de kraft para novo fornecedor, na grade da base atual |
 | `consulta.py` | Consulta de preços: lê todos os `precos_*.csv` e ordena por preço unitário |
 | `orcamento.py` | **Orçador de etiquetas**: aproveitamento, modalidade mais barata e custo total |
 
